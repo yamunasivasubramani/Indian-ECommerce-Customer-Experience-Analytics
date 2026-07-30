@@ -101,24 +101,31 @@ PostgreSQL database management · SQL query development · Python data processin
 ## 📂 Repository Structure
 
 ```
-ecommerce-customer-analytics-dashboard/
+Indian-ECommerce-Customer-Analytics/
 ├── README.md
+├── requirements.txt
+├── .gitignore
 ├── data/
-│   └── ecommerce_data.csv
-├── python/
-│   └── data_cleaning.py
+│   └── e-commerce_data.csv
+├── docs/
+│   ├── project_overview.md
+│   ├── business_questions.md
+│   ├── key_insights.md
+│   └── visualization.md
 ├── sql/
-│   └── queries.sql
-├── powerbi/
-│   └── ecommerce_dashboard.pbix
-├── screenshots/
-│   ├── dashboard1_overview.png
-│   ├── dashboard2_satisfaction.png
-│   ├── dashboard3_loyalty.png
-│   ├── dashboard4_service.png
-│   └── dashboard5_executive.png
-└── docs/
-    └── PROJECT_DOCUMENTATION.pdf
+│   ├── 00_database_exploration.sql
+│   ├── 01_customer_overview.sql
+│   ├── 02_customer_satisfaction.sql
+│   ├── 03_customer_loyalty.sql
+│   ├── 04_website_performance.sql
+│   └── 05_executive_insights.sql
+└── visualization/
+    ├── e-commerce dashboard.pbix
+    ├── db1_customer_overview.png
+    ├── db2_customer_satisfaction.png
+    ├── db3_customer_loyalty.png
+    ├── db4_digital_experience.png
+    └── db5_executive_insights.png
 ```
 
 ## 📝 Conclusion
