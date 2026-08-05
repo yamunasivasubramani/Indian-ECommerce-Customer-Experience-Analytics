@@ -63,7 +63,8 @@ Business Insights → Strategic Recommendations
 
 **5. Executive Insights & Strategic Recommendations** — overall satisfaction, loyalty, and service quality with a strategic recommendation panel for decision-makers
 
-<!-- Add screenshots below once exported from Power BI -->
+<!-- Add screenshots below once exported from Power BI --><img width="909" height="484" alt="db1_customer_overview" src="https://github.com/user-attachments/assets/19d1f9e2-6277-436d-930d-5c311eb23fe7" />
+
 <!-- ![Customer Overview Dashboard](screenshots/dashboard1_overview.png) -->
 <!-- ![Customer Satisfaction Dashboard](screenshots/dashboard2_satisfaction.png) -->
 <!-- ![Customer Loyalty Dashboard](screenshots/dashboard3_loyalty.png) -->
