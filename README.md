@@ -64,11 +64,12 @@ Business Insights → Strategic Recommendations
 **5. Executive Insights & Strategic Recommendations** — overall satisfaction, loyalty, and service quality with a strategic recommendation panel for decision-makers
 
 <!-- Add screenshots below once exported from Power BI -->
-<!-- ![Customer Overview Dashboard](screenshots/dashboard1_overview.png) -->
-<!-- ![Customer Satisfaction Dashboard](screenshots/dashboard2_satisfaction.png) -->
-<!-- ![Customer Loyalty Dashboard](screenshots/dashboard3_loyalty.png) -->
-<!-- ![Digital Experience Dashboard](screenshots/dashboard4_service.png) -->
-<!-- ![Executive Insights Dashboard](screenshots/dashboard5_executive.png) -->
+<!-- ![Customer Overview Dashboard](screenshots/dashboard1_overview.png) --><img width="909" height="484" alt="db1_customer_overview" src="https://github.com/user-attachments/assets/19d1f9e2-6277-436d-930d-5c311eb23fe7" />
+<!-- ![Customer Satisfaction Dashboard](screenshots/dashboard2_satisfaction.png) --><img width="912" height="482" alt="db2_customer_satisfaction" src="https://github.com/user-attachments/assets/42670016-0e70-44a4-b10a-f4e4c9396b79" />
+<!-- ![Customer Loyalty Dashboard](screenshots/dashboard3_loyalty.png) --><img width="930" height="482" alt="db3_customer_loyalty" src="https://github.com/user-attachments/assets/04ba33f4-900d-4b13-8423-7a5a77eb261a" />
+<!-- ![Digital Experience Dashboard](screenshots/dashboard4_service.png) --><img width="902" height="487" alt="db4_digital_experience" src="https://github.com/user-attachments/assets/4c09d7d0-41ae-489e-9ffd-fd049162dd4d" />
+<!-- ![Executive Insights Dashboard](screenshots/dashboard5_executive.png) --><img width="907" height="491" alt="db5_executive_insights" src="https://github.com/user-attachments/assets/2bc12b35-aa32-480a-a496-1d68437b54d6" />
+
 
 ## 💡 Key Business Insights
 
